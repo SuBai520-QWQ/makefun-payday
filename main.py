@@ -2,7 +2,7 @@ import os
 from pathlib import Path
 
 
-LINE = "You got paid Friday. By Monday I'd paid your rent, a $14.99 subscription you forgot for the third month, and a $42 'small treat' — I'm not empty, I'm itemised."
+LINE = "You got paid Friday. By Monday I'd paid your rent, the $14.99 subscription you forgot for the third month, and a $42 'small treat' — I'm not empty, I'm itemised."
 
 
 def main():
